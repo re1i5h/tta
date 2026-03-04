@@ -1,0 +1,24 @@
+TEST:
+  BATCH_SIZE: 64
+
+OPTIM:
+  METHOD: Adam
+  STEPS: 1
+  BETA: 0.9
+  LR: 1e-3
+  WD: 0.
+
+INPUT:
+  SIZE: (32, 32)
+
+ADAPTER:
+  NAME: cotta
+  CoTTA:
+    MT_ALPHA: 0.999
+    RST_M: 0.01
+    AP: 0.92
+    N_AUG: 32
+
+LOADER:
+  SAMPLER:
+    TYPE: "class_temporal"
